@@ -24,8 +24,7 @@
       }
     ],
     "links": {
-      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-qmldir",
-      "funding": ""
+      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-qmldir"
     }
   },
   "bindings": {

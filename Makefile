@@ -1,6 +1,7 @@
 LANGUAGE_NAME := tree-sitter-qmldir
 HOMEPAGE_URL := https://github.com/tree-sitter-grammars/tree-sitter-qmldir
 VERSION := 0.1.0
+DESCRIPTION := tree-sitter for qmldir
 
 # repository
 SRC_DIR := src
